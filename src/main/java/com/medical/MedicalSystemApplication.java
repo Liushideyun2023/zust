@@ -1,13 +1,11 @@
-package cn.edu.zust.ze.shop.demo2;
+package com.medical;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-public class Demo2Application {
-
+public class MedicalSystemApplication {
     public static void main(String[] args) {
-        SpringApplication.run(Demo2Application.class, args);
+        SpringApplication.run(MedicalSystemApplication.class, args);
     }
-
 }
